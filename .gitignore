@@ -1,0 +1,40 @@
+# Generated scan reports in results/ (preserve directory with .gitkeep)
+results/*
+!results/.gitkeep
+
+# Generated report files at repository root or output locations
+/scan_*.txt
+/scan_*.csv
+/scan_*.json
+/report_*.txt
+/report_*.csv
+/report_*.json
+/output_*.txt
+/output_*.csv
+/output_*.json
+/dirphantom_report.*
+
+# Temporary and runtime artifacts
+dirphantom.*/
+dirphantom_mock.*/
+.dirphantom_report.*
+*.tmp
+*.tsv
+*.log
+*.bak
+*~
+*.swp
+*.swo
+
+# Local configuration, credentials, and editor/OS artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.p12
+*.crt
